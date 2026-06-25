@@ -1,0 +1,7 @@
+# Ignore environment and secret files
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
